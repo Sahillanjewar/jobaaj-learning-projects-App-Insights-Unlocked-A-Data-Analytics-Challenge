@@ -2,9 +2,9 @@
 This project analyzes Google Play Store app data to uncover insights that help improve app development strategies, user experience, installs, and revenue.
 The dataset is sourced from Kaggle:
 
-🔗 Dataset: https://www.kaggle.com/datasets/lava18/google-play-store-apps
+ Dataset: https://www.kaggle.com/datasets/lava18/google-play-store-apps
 
-🎯 Problem Statement
+ Problem Statement
 
 Identify key success factors for apps
 This involves analyzing ratings, installs, pricing, and updates to determine what drives app performance.
@@ -21,7 +21,7 @@ This examines how pricing models and technical factors influence user satisfacti
 Provide actionable recommendations for stakeholders
 The analysis is translated into practical strategies for business growth.
 
-👥 Stakeholders
+Stakeholders
 Internal Stakeholders
 
 App Developers
@@ -47,7 +47,7 @@ Advertisers can focus on high-install categories for better engagement.
 Technology Partners
 Partners can collaborate on trending and high-growth app segments.
 
-📊 Tools Used
+Tools Used
 
 Tableau (Dashboard Development)
 Used to create interactive dashboards and visual analytics.
@@ -61,7 +61,7 @@ Used to present findings and business recommendations clearly.
 GitHub (Version Control & Documentation)
 Used to maintain project files and documentation professionally.
 
-🧹 Data Cleaning & Preprocessing
+ Data Cleaning & Preprocessing
 
 Handled missing values in Rating
 Missing ratings were removed or treated to maintain data accuracy.
@@ -81,7 +81,7 @@ Date fields were formatted to analyze update trends over time.
 Cleaned Size column (MB conversion)
 App sizes were standardized into MB for consistency.
 
-📈 Metrics Developed
+ Metrics Developed
 
 Average Rating
 Measures overall user satisfaction across apps.
@@ -104,7 +104,7 @@ Helps understand technical trends within each category.
 Update Frequency
 Measures how often apps are updated to maintain relevance.
 
-📊 Dashboard Features (Tableau)
+ Dashboard Features (Tableau)
 
 KPI Cards (Total Apps, Avg Rating, Total Installs)
 Provide a quick overview of overall platform performance.
@@ -130,8 +130,8 @@ Identifies the primary target audience age group.
 Update Trend Analysis
 Shows patterns in app updates over time.
 
-🔎 Key Insights
-1️⃣ Key Factors for App Success
+Key Insights
+1️ Key Factors for App Success
 
 Higher installs generally correlate with higher ratings
 Popular apps often maintain strong user satisfaction levels.
@@ -148,7 +148,7 @@ Users prefer apps that are optimized and storage-efficient.
 Popular categories include Gaming, Tools, and Productivity
 These categories consistently attract high installs and engagement.
 
-2️⃣ Business Recommendations
+2️ Business Recommendations
 
 Focus on high-performing categories
 Invest resources in categories with strong demand.
